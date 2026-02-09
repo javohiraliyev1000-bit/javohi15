@@ -1,0 +1,85 @@
+body{
+    background-color: black;
+}
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    color: inherit;
+}
+header, main{
+    background-color: black;
+    
+}
+.wsx{
+    display: flex;
+    justify-content: center;
+}
+ul{
+    display: flex;
+    align-items: center;
+    gap: 25px;;
+
+}
+a{
+    color: white;
+}
+h1{
+    text-align: center;
+}
+.boks{
+    color: aliceblue;
+}
+.boxi{
+    color: aliceblue;
+}
+
+.buy-now{
+    color: blue;
+margin-top: 45px;
+}
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+.div-0{
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+}
+.p1{
+      font-weight: 400;
+    font-size: 10px;
+    color: aliceblue;
+}
+.p2{
+      font-weight: 700;
+    font-size: 30px;
+    color: #fffdfd;
+}
+.xsw{
+    border: 3px solid rgb(255, 140, 8);
+    width: 70px;
+    margin-top: 10px;
+
+}
+.rew{
+     border: 3px solid rgb(255, 140, 8);
+    width: 70px;
+    margin-top: 10px;
+
+}
+.sokin{
+     border: 3px solid rgb(255, 140, 8);
+    width: 70px;
+    margin-top: 10px;
+
+}
+.foter{
+    background-color: black;
+
+}
